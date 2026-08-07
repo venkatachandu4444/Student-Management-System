@@ -1,114 +1,86 @@
 # 🎓 Student Management System
 
-A Java-based Student Management System developed to simplify the management of student records in educational institutions. The application allows administrators to efficiently perform CRUD (Create, Read, Update, Delete) operations while maintaining student information in a database.
+A desktop-based Student Management System developed using Java and MySQL to efficiently manage student information through a graphical user interface.
 
 ---
 
-## 📌 Features
+## Features
 
-- Add New Student
-- View Student Records
-- Update Student Information
-- Delete Student Records
-- Search Student Details
-- User-Friendly Interface
-- Database Connectivity using JDBC
-- Input Validation
-- Exception Handling
+- Add Student
+- Update Student
+- Delete Student
+- Search Student
+- View Student Details
+- Database Connectivity
+- Simple GUI using Java Swing
 
 ---
 
-## 🛠️ Tech Stack
+## Technologies Used
 
 - Java
 - Java Swing
 - JDBC
 - MySQL
-- OOP Concepts
-- SQL
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
-Student-Management-System/
+src/
 │
-├── src/
-│   ├── model/
-│   ├── database/
-│   ├── ui/
-│   └── main/
-│
-├── database.sql
-└── README.md
+├── Main.java
+├── AppGUI.java
+├── Table.java
+└── dbConnect.java
 ```
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
-1. Clone the repository
+1. Clone the repository.
 
-```bash
-git clone https://github.com/venkatachandu4444/Student-Management-System.git
-```
-
-2. Open the project in IntelliJ IDEA / Eclipse / NetBeans.
+2. Import the project into IntelliJ IDEA or Eclipse.
 
 3. Create the MySQL database.
 
-4. Import the SQL file.
+4. Update database username and password inside
 
-5. Update database credentials.
+```
+dbConnect.java
+```
 
-6. Run the Main.java file.
+5. Run
 
----
-
-## 🗄️ Database
-
-Database: **MySQL**
-
-Example Tables
-
-- Students
-- Courses
-- Attendance
-- Results
+```
+Main.java
+```
 
 ---
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
-Through this project I gained practical experience in
-
-- Object-Oriented Programming
-- JDBC Connectivity
-- SQL Queries
+- Java Programming
+- OOP Concepts
+- JDBC
+- MySQL
 - CRUD Operations
-- Exception Handling
-- Java Swing GUI Development
-- Database Design
+- GUI Development
 
-## 🔮 Future Improvements
+---
 
-- User Authentication
-- Role-Based Access
-- Attendance Management
+## Future Enhancements
+
+- Login Authentication
+- Attendance Module
 - Marks Management
-- Report Generation
-- Export to Excel/PDF
+- Export Reports
+- Student Photo Upload
 
 ---
 
-## 👨‍💻 Author
+## Author
 
-**Vegendla Venkata Chandu**
-
-GitHub:
-https://github.com/venkatachandu4444
-
----
-
-## ⭐ If you found this project useful, consider giving it a Star.
+Vegendla Venkata Chandu
